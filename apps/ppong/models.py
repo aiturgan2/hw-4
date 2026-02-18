@@ -9,3 +9,7 @@ class CompanyInfo(models.Model):
     email = models.EmailField(verbose_name="контактный email")
     phone = models.IntegerField(verbose_name="номер телефона")
     working_hours = models.IntegerField(verbose_name="время работы")
+
+    class Meta:
+        verbose_name = "Информация о компании"
+        verbose_name_plural = "Информации о компаний"
